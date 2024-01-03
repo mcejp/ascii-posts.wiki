@@ -21,3 +21,5 @@ graph LR;
 
 ### Unsolved issues
 - post titles must be valid file names (no forward slashes)
+	- can work around by substituting special characters with Unicode look-alikes
+- different interpretations of newlines between Joplin & GitHub
