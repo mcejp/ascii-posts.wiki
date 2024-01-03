@@ -1,0 +1,1 @@
+- good intro: https://www.cs.utexas.edu/users/rossbach/pubs/ppopp012-rossbach.pdf
