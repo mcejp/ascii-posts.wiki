@@ -1,10 +1,10 @@
-What has worked best for me in the past is to approach the presentation as a _narrative_. I would first think about what I want to say, test how it works time-wise, and only make slides to support the narrative (the key idea being that the slides _don't need to stand on their own_; an exception might be if you're preparing a university lecture).
+What has worked best for me in the past is to approach the presentation as a _narrative_. I would first think about what I want to say, write it down, try out how it works time-wise, and only make slides to support the narrative (the key idea being that the slides _don't need to stand on their own_; an exception might be if you're preparing a university lecture).
 
-Then, practise. A lot. Unless you are a master improvisator, you should learn the narrative down to the order of your sentences. It is usually easier to improvize the wording _within_ the sentences, and in that case it's not necessary to memorize them exactly. Doing that also gives a more natural impression.
+Then, practise. A lot. Unless you are a proficient improvisator, I'd recommend learning the narrative down to the order of your sentences. It is usually easier to improvize the wording _within_ the sentences, and if you're comfortable with that, it's not necessary to memorize them exactly. But you might find yourself inserting excess filler phrases that degrade the impactfulness of your speech. On the other hand, speaking off-the-cuff might make for a more confident impression.
 
 During practice, speak aloud -- get comfortable hearing yourself talk. If you usually present with headphones, put them on so your practice is as realistic as possible.
 
-Needless to say, all this takes a bunch of time; making a high-quality presentation _quickly_ is still an unsolved problem for me. Somewhat counter-intuitively, very short presentations (<= 7 min) seem to take a disproportionate amount of time. It's not trivial to distill a complex topic enough to fit a lightning talk.
+Needless to say, all this takes a bunch of time; making a high-quality presentation _quickly_ is still an unsolved problem for me. Somewhat counter-intuitively, very short presentations (&le; 7 min) seem to take a disproportionate amount of time. It's not trivial to distill a complex topic enough to fit a lightning talk.
 
 ### Structure
 It should be logical, and gradually build up to the pinnacle of the presentation -- the main point that you are driving. If you have the urge to jump back and forth between slides, you got the order wrong.
