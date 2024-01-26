@@ -41,3 +41,9 @@ Some recommended typefaces:
 
 ### Title slide
 Often I try to make the title slide more appealing with an appropriate stock image. [Unsplash](https://unsplash.com/) is an invaluable source for these.
+
+## Some examples and references
+
+- [Change with Jim Keller](https://youtu.be/hGq4nGESG0I): minimalist slides, continuous narrative
+- [QuakeCon 2013: The Physics of Light and Rendering](https://youtu.be/P6UKhR0T6cs): John Carmack giving a 90 minute lecture with a whiteboard, no slides and barely any notes
+- [Think Fast, Talk Smart: Communication Techniques](https://youtu.be/HAnw168huqA)

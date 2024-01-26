@@ -28,6 +28,7 @@ graph LR;
 ```
 
 ### Unsolved issues
+- [small repositories' Wikis are excluded from search engine indexing](https://github.com/orgs/community/discussions/4992#discussioncomment-1448177)
 - different interpretations of newlines between Joplin & GitHub
 - post titles must be valid file names (no forward slashes)
 	- work-around; substitute special characters with their Unicode look-alikes
