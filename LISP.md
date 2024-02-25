@@ -2,6 +2,7 @@ LISP 1 vs 2: https://news.ycombinator.com/item?id=12799227
 
 - Scheme
 	- Racket
+	- [Ribbit](http://www.iro.umontreal.ca/~feeley/papers/YvonFeeleyVMIL21.pdf)?
 - Common Lisp
 	- Allegro Common Lisp
 	- Clojure (derivative)
